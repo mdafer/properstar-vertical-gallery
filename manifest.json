@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Properstar Vertical Gallery",
+  "version": "1.0",
+  "description": "Adds a button to open all carousel images in a vertical scrollable gallery.",
+  "permissions": ["scripting", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.properstar.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
